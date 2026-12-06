@@ -7,7 +7,7 @@
 ![示例报告：封面、执行摘要与增长章节](examples/images/preview-1.jpg)
 ![示例报告：互动质量、内容分析与行动方案](examples/images/preview-2.jpg)
 
-**完整示例：** [sample-report.pdf](examples/sample-report.pdf)（16 页）· [sample-report.html](examples/sample-report.html)。示例中的品牌、账号和所有数字均为虚构。
+**完整示例：** [中文 PDF](examples/sample-report.pdf)（16 页）· [中文 HTML](examples/sample-report.html) · [英文 PDF](examples/sample-report.en.pdf) · [英文 HTML](examples/sample-report.en.html)。示例中的品牌、账号和所有数字均为虚构。
 
 ## 报告包含什么
 

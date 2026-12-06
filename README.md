@@ -4,10 +4,10 @@
 
 A Claude skill that audits a brand's X (Twitter) account and delivers a consulting-style, client-ready report: a designed HTML document with a cover, contents, numbered charts and tables, linked evidence posts and a 90-day plan. It exports to a paginated A4 PDF.
 
-![Sample report: cover, executive summary and growth chapter](examples/images/preview-1.jpg)
-![Sample report: engagement quality, content analysis and action plan](examples/images/preview-2.jpg)
+![Sample report: cover, executive summary and growth chapter](examples/images/preview-en-1.jpg)
+![Sample report: engagement quality, content analysis and action plan](examples/images/preview-en-2.jpg)
 
-**See a full sample:** [sample-report.pdf](examples/sample-report.pdf) (16 pages) · [sample-report.html](examples/sample-report.html). The brand, handle and all numbers in the sample are fictional.
+**See a full sample:** [English PDF](examples/sample-report.en.pdf) (16 pages) · [English HTML](examples/sample-report.en.html) · [Chinese PDF](examples/sample-report.pdf) · [Chinese HTML](examples/sample-report.html). The brand, handle and all numbers in the samples are fictional.
 
 ## What you get
 
@@ -56,7 +56,7 @@ python3 scripts/analyze_x_analytics.py \
 | `references/design-guide.md` | Layout, Chinese line-break rules, wording and evidence-link rules for the designed report |
 | `assets/report-template.html` | Designed report template in Chinese: cover, contents, chapter components and SVG chart helpers, filled with sample data |
 | `assets/report-template.en.html` | The same template in English |
-| `examples/` | A complete sample report for a fictional brand (HTML and PDF), preview images, and fictional X Analytics exports in `examples/data/` |
+| `examples/` | Complete sample reports for a fictional brand in English and Chinese (HTML and PDF), preview images, and fictional X Analytics exports in `examples/data/` |
 
 ## Install
 
