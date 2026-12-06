@@ -16,7 +16,8 @@ A Claude skill that audits a brand's X (Twitter) account and delivers a consulti
 - **Engagement authenticity checks.** Flags posts where likes approach impressions and compares the liker audience with the target market.
 - **Content diagnostics.** Format, hashtag count and copy length against clicks and follows; top posts; execution issues (typos, hashtag stuffing, duplicate reminders) with links to each post.
 - **Benchmark, scorecard and plan.** An 8-dimension health score, a competitor comparison, an impact × effort matrix, a 90-day roadmap, KPI targets and a test plan.
-- **Print-ready.** A4 pagination, page numbers, a full-bleed cover and Chinese line-break rules that keep headings from splitting mid-word.
+- **English or Chinese.** Two report templates with the same layout and charts. The Chinese one has line-break rules that keep headings from splitting mid-word.
+- **Print-ready.** A4 pagination, page numbers and a full-bleed cover.
 
 It combines public profile data with X Analytics exports to answer:
 
@@ -26,6 +27,21 @@ It combines public profile data with X Analytics exports to answer:
 - Which content, formats, hashtag counts and copy lengths work?
 - How does the account compare with its competitors?
 - What should change in the next 90 days, and how will we know it worked?
+
+## Try it in one minute
+
+The repository ships fictional X Analytics exports for a made-up brand, so you can run the analysis without any account access:
+
+```bash
+git clone https://github.com/CCCat404/x-account-audit && cd x-account-audit
+python3 scripts/analyze_x_analytics.py \
+  --account examples/data/sample_account_overview.csv \
+  --content examples/data/sample_content.csv \
+  --video examples/data/sample_video_overview.csv \
+  --since 2026-06-01 --out summary.md
+```
+
+`summary.md` shows monthly growth, the last 28 days against the prior 28, paid vs organic conversion, hashtag and length breakdowns, like anomalies and video stats. The data is built to show the patterns the skill looks for: a promoted month, two like anomalies and hashtag stuffing.
 
 ## Contents
 
@@ -38,8 +54,9 @@ It combines public profile data with X Analytics exports to answer:
 | `references/scorecard.md` | 8-dimension health scorecard with scoring anchors |
 | `references/report-template.md` | Section-by-section content of the report |
 | `references/design-guide.md` | Layout, Chinese line-break rules, wording and evidence-link rules for the designed report |
-| `assets/report-template.html` | Designed report template: cover, contents, chapter components and SVG chart helpers, filled with sample data |
-| `examples/` | A complete sample report for a fictional brand (HTML and PDF) and the preview images |
+| `assets/report-template.html` | Designed report template in Chinese: cover, contents, chapter components and SVG chart helpers, filled with sample data |
+| `assets/report-template.en.html` | The same template in English |
+| `examples/` | A complete sample report for a fictional brand (HTML and PDF), preview images, and fictional X Analytics exports in `examples/data/` |
 
 ## Install
 

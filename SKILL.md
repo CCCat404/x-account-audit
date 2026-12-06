@@ -44,7 +44,7 @@ python3 scripts/analyze_x_analytics.py --account overview.csv --content content.
   --video video.csv --since 2026-06-01 --end 2026-11-30 --out summary.md --json summary.json
 ```
 
-It needs only the Python standard library. Read `summary.md`, and use `summary.json` for exact figures and charts.
+It needs only the Python standard library. Read `summary.md`, and use `summary.json` for exact figures and charts. To see what the exports look like, or to test the script, run it on the fictional files in `examples/data/`.
 
 ## 3. Analyse
 
@@ -61,9 +61,9 @@ Work through every area below. `references/analysis-playbook.md` has the method,
 
 ## 4. Write the report
 
-Deliver the report as a designed HTML document built from `assets/report-template.html`. Follow `references/design-guide.md` for format, line breaks, wording and evidence links, and `references/report-template.md` for what each chapter contains. The chapters are: executive summary, health scorecard (`references/scorecard.md`), growth and key metrics, paid promotion, engagement quality and audience fit, content, video, community and brand risk, competitor benchmark, action plan with an impact × effort matrix and a 90-day roadmap, KPI targets with a test plan, and a methods appendix.
+Deliver the report as a designed HTML document built from `assets/report-template.html` (Chinese) or `assets/report-template.en.html` (English); pick the one that matches the report language. Follow `references/design-guide.md` for format, line breaks, wording and evidence links, and `references/report-template.md` for what each chapter contains. The chapters are: executive summary, health scorecard (`references/scorecard.md`), growth and key metrics, paid promotion, engagement quality and audience fit, content, video, community and brand risk, competitor benchmark, action plan with an impact × effort matrix and a 90-day roadmap, KPI targets with a test plan, and a methods appendix.
 
-1. Copy the template, replace every `{{PLACEHOLDER}}` (brand, handle, client, agency, dates, period) and every sample value marked 示例.
+1. Copy the template, replace every `{{PLACEHOLDER}}` (brand, handle, client, agency, dates, period) and every sample value (marked 示例 in the Chinese template, Sample in the English one).
 2. Feed each `charts.*` call the real numbers from `summary.json` and your public-data sample.
 3. Keep the text version's level of detail: full tables, examples with numbers and the appendix.
 4. Link every cited post with `<a class="post">`, using the content export's `Post Link` column.
@@ -75,8 +75,8 @@ Rules that matter most:
 
 - **Every claim carries its number**, and every number comes from the data or the script output.
 - **Say what is inferred.** "Likely promoted", "backend impressions appear to exclude promotion" and "possible inauthentic engagement" are inferences: label them and name the record (X Ads reports) that would confirm them.
-- **Client-facing tone.** Write plain, professional Chinese: no slogans, no symbol shorthand in prose, no blame. Phrase sensitive findings as risks with a verification step.
-- **Headings break only at phrase boundaries.** Use the template's `|` markers; never split a word or a number from its unit.
+- **Client-facing tone.** Write plain, professional language: no slogans, no symbol shorthand in Chinese prose, no blame. Phrase sensitive findings as risks with a verification step.
+- **Chinese headings break only at phrase boundaries.** Use the template's `|` markers; never split a word or a number from its unit. English headings wrap normally.
 - **Recommendations trace to evidence.** Each row names the finding it answers, its impact, its effort and a 90-day KPI.
 
 ## 5. Check before handing over

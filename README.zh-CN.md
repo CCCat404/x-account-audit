@@ -16,7 +16,23 @@
 - **互动真实性检查。** 标出点赞数接近曝光数的帖子，并把点赞用户画像和目标市场对比。
 - **内容诊断。** 素材类型、标签数量、文案长度与点击和关注的关系；表现最好的帖子；执行问题（错别字、标签堆砌、重复提醒），每一条都附原帖链接。
 - **对标、评分与方案。** 八个维度的健康度评分、竞品对比、影响 × 投入矩阵、90 天路线图、KPI 目标和测试计划。
-- **可直接打印。** A4 分页、页码、满版封面；中文标题按词组换行，不会把一个词拆到两行。
+- **中英文两套模板。** 版式和图表相同；中文模板的标题按词组换行，不会把一个词拆到两行。
+- **可直接打印。** A4 分页、页码、满版封面。
+
+## 一分钟试用
+
+仓库里附带一套虚构品牌的 X Analytics 导出文件，没有账号后台权限也能直接跑分析：
+
+```bash
+git clone https://github.com/CCCat404/x-account-audit && cd x-account-audit
+python3 scripts/analyze_x_analytics.py \
+  --account examples/data/sample_account_overview.csv \
+  --content examples/data/sample_content.csv \
+  --video examples/data/sample_video_overview.csv \
+  --since 2026-06-01 --out summary.md
+```
+
+`summary.md` 会列出每月增长、近 28 天对比、推广帖与自然帖的转化、标签数和文案长度分析、点赞异常和视频数据。示例数据里特意设计了一次推广、两条点赞异常帖和标签堆砌，方便看到 skill 会找出哪些问题。
 
 ## 需要的数据
 
