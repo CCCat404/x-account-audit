@@ -1,6 +1,6 @@
 # Report template
 
-What each chapter contains. The page itself is built from `assets/report-template.html`; `design-guide.md` covers layout, line breaks, wording and links.
+What each chapter contains. The page itself is built from `assets/report-template.html` (Chinese) or `assets/report-template.en.html` (English); `design-guide.md` covers layout, line breaks, wording and links.
 
 A client-ready report has the sections below in this order. Keep the headings; drop a section only when there is no data for it, and say so in the method section.
 

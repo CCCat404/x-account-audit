@@ -1,6 +1,6 @@
 # Design guide for the client report
 
-The client-facing report is a designed HTML document built from `assets/report-template.html`. It reads like a consulting firm's report: a cover, a contents list, numbered chapters that each open with a one-line conclusion, numbered exhibits with sources, and a methods appendix. These rules come from client review rounds. Follow them exactly.
+The client-facing report is a designed HTML document built from `assets/report-template.html` (Chinese) or `assets/report-template.en.html` (English). Both share the layout, components and chart helpers; the English one uses Source Serif 4 and IBM Plex Sans, writes "Exhibit n", and lets headings wrap normally. It reads like a consulting firm's report: a cover, a contents list, numbered chapters that each open with a one-line conclusion, numbered exhibits with sources, and a methods appendix. These rules come from client review rounds. Follow them exactly.
 
 ## Format
 
@@ -18,6 +18,9 @@ The client-facing report is a designed HTML document built from `assets/report-t
 
 ## Line breaks (Chinese)
 
+These rules apply to the Chinese template. In English, write headings as plain sentences without `|` markers.
+
+
 - Never let a heading break inside a word or between a number and its unit. "官方账|号" and "5.5 / 秒" are bugs.
 - In `.ch-title`, `.ex-title`, `.k-title` and `.action h3`, the script turns each clause into an unbreakable phrase. It breaks only after `，；：` or at a `|` you insert. Add `|` at natural pauses inside any clause longer than about 14 characters, for example `推广帖贡献了绝大部分浏览，|但转化率|比其他帖子低约 50 倍`.
 - Write the cover title as two `<span class="ph">` phrases.
@@ -26,8 +29,9 @@ The client-facing report is a designed HTML document built from `assets/report-t
 ## Wording
 
 - Plain, professional Chinese. Avoid slogans and vivid metaphors: no "止血", "少发多精", "两个世界", "脱钩", "买到了曝光，没有买到受众", "钩子", "硬新闻".
+- In English, the same standard: plain sentences, no hype ("skyrocketing", "game-changer", "bought eyeballs, not fans"). Write "about 40 times", but "40×" is fine in KPI tiles, tables and charts.
 - Don't use symbol shorthand in prose: write "约 50 倍", "3 倍", "不超过 2 个", not "≈50×", "×3", "≤ 2 个". Symbols are fine inside tables and charts.
-- No English labels on the page ("Exhibit", "So what") except the agency line and data field names that have no Chinese equivalent.
+- In a Chinese report, no English labels on the page ("Exhibit", "So what") except the agency line and data field names that have no Chinese equivalent.
 - Every claim carries its number. Mark inferences ("疑似", "推断") and name the record that would confirm them.
 - Neutral about people and vendors: describe effects and risks, not blame.
 
@@ -46,6 +50,6 @@ The client-facing report is a designed HTML document built from `assets/report-t
 
 ## Before handing over
 
-- Replace every `{{PLACEHOLDER}}` and every sample value marked 示例, then search the file for `示例`, `{{` and `POST_ID`.
+- Replace every `{{PLACEHOLDER}}` and every sample value, then search the file for `示例` (Chinese) or `Sample` (English), `{{` and `POST_ID`.
 - Run the checks: no overflowing chart labels, no broken `.ph` phrases, no horizontal page scroll, and no console errors.
 - The report contains client data. Publish it privately and let the user decide who it is shared with.
