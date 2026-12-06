@@ -539,7 +539,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     },
     // groups: [{name, parts:[{name, value, tone}]}] — percentages adding to 100
     stacked(id, groups) {
-      const W = 460, rowH = 58, left = 44, barW = 400, H = rowH * groups.length + 4;
+      const W = 460, rowH = 58, left = 70, barW = 380, H = rowH * groups.length + 4;
       let s = '';
       groups.forEach((g, i) => {
         const y = 4 + i * rowH; let x = left;
@@ -635,7 +635,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   charts.hbars('ex-country', [
     { name: 'Country A', value: 24.1, label: '24.1%', tone: 'risk' }, { name: 'Country B', value: 15.8, label: '15.8%', tone: 'risk' },
     { name: 'Target market', value: 9.6, label: '9.6%', tone: 'accent' }, { name: 'Other', value: 50.5, label: '50.5%', tone: 'grey' },
-  ], { width: 460, left: 64, barMax: 300, max: 55, label: 'Likers by country (sample)' });
+  ], { width: 460, left: 104, barMax: 280, max: 55, label: 'Likers by country (sample)' });
   charts.stacked('ex-profile', [
     { name: 'Device', parts: [{ name: 'Web', value: 61, tone: 'risk' }, { name: 'Android', value: 31, tone: 'grey' }, { name: 'iOS', value: 8, tone: 'accent' }] },
     { name: 'Relation', parts: [{ name: 'Non-followers', value: 79, tone: 'risk' }, { name: 'Followers', value: 21, tone: 'accent' }] },
